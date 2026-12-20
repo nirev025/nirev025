@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg?v=2" width="100%" alt="S. Nandhavishnu - Department Associate, Department of Information Technology, Dr. MCET Pollachi" />
+  <img src="header-nandhu.svg" width="100%" alt="S. Nandhavishnu - Department Associate, Department of Information Technology, Dr. MCET Pollachi" />
 </p>
 
 <p align="center">
