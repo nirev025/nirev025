@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header-nandhu.svg" width="100%" alt="S. Nandhavishnu - Department Associate, Department of Information Technology, Dr. MCET Pollachi" />
+  <img src="header-nandhu.svg" width="100%" alt="S. Nandhavishnu, Department Associate, Dr. MCET Pollachi" />
 </p>
 
 <p align="center">
@@ -33,34 +33,45 @@
 > A web development or IT role in or around Pollachi and Coimbatore, where the pages I build are part of the job.
 > I also take freelance work on shop websites and short promo videos.
 
-<br />
-
 <h2 align="center">Things I've shipped</h2>
 
-<table width="100%" border="0" align="center">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://pizza-crave.web.app" target="_blank"><img src="pizza-crave.jpg" width="100%" alt="Pizza Crave website" /></a>
-      <h3>Pizza Crave</h3>
-      <p><sub>A restaurant site for a wood-fired pizza shop: a 3D scroll hero, a build-your-own-pizza builder that prices every topping as you tap it, a cart with order cancel, and table booking.</sub></p>
-      <p><a href="https://pizza-crave.web.app" target="_blank"><img src="https://img.shields.io/badge/Live_site-Visit-F5A524?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0B0B10" alt="Pizza Crave live site" /></a></p>
-      <p><sub>pizza-crave.web.app</sub></p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://drivenow-car-rental.web.app" target="_blank"><img src="drivenow.jpg" width="100%" alt="DriveNow car rental site" /></a>
-      <h3>DriveNow</h3>
-      <p><sub>A car rental demo: the camera circles a 3D car as you scroll, a booking flow that finishes in under a minute, and a small admin page to add and tag cars.</sub></p>
-      <p><a href="https://drivenow-car-rental.web.app" target="_blank"><img src="https://img.shields.io/badge/Live_demo-Visit-F5A524?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0B0B10" alt="DriveNow live demo" /></a></p>
-      <p><sub>drivenow-car-rental.web.app</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://pizza-crave.web.app" target="_blank"><img src="pizza-crave.jpg" width="100%" alt="Pizza Crave website" /></a>
+</p>
+
+<h3 align="center">Pizza Crave</h3>
+
+<p align="center">
+  <sub>A restaurant site for a wood-fired pizza shop: a 3D scroll hero, a build-your-own-pizza builder that
+  prices every topping as you tap it, a cart with order cancel, and table booking.</sub>
+</p>
+
+<p align="center">
+  <a href="https://pizza-crave.web.app" target="_blank"><img src="https://img.shields.io/badge/Live_site-Visit-F5A524?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0B0B10" alt="Pizza Crave live site" /></a>
+</p>
+
+<p align="center"><sub>pizza-crave.web.app</sub></p>
+
+<p align="center">
+  <a href="https://drivenow-car-rental.web.app" target="_blank"><img src="drivenow.jpg" width="100%" alt="DriveNow car rental site" /></a>
+</p>
+
+<h3 align="center">DriveNow</h3>
+
+<p align="center">
+  <sub>A car rental demo: the camera circles a 3D car as you scroll, a booking flow that finishes in under a
+  minute, and a small admin page to add and tag cars.</sub>
+</p>
+
+<p align="center">
+  <a href="https://drivenow-car-rental.web.app" target="_blank"><img src="https://img.shields.io/badge/Live_demo-Visit-F5A524?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0B0B10" alt="DriveNow live demo" /></a>
+</p>
+
+<p align="center"><sub>drivenow-car-rental.web.app</sub></p>
 
 <p align="center">
   <b>MCET ITES</b> <sub>· the department's own system for labs, devices and grievances at Dr. MCET. Python, running on PythonAnywhere, behind a staff sign-in.</sub>
 </p>
-
-<br />
 
 <h2 align="center">How I work</h2>
 
@@ -91,30 +102,33 @@
   </a>
 </p>
 
-<br />
-
 <h2 align="center">Writing on Pocket FM</h2>
 
 <p align="center">
   I publish serial fiction on Pocket FM. Two series, both live: one in Tamil, one in English.
 </p>
 
-<table width="100%" border="0" align="center">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>பறவை · Paravai</h3>
-      <p><sub>Tamil, Suspense &amp; Thriller. A young Chennai reporter follows a tattoo shop where a small black bird tattoo pays ten thousand rupees in five minutes, and finds out who is paying and why.</sub></p>
-      <p><a href="https://pocketfm.com/show/paravai/8ba3ff764fb5e5bb39105acc5ab97c8f5ba8e65b" target="_blank"><img src="https://img.shields.io/badge/Listen_on_Pocket_FM-Tamil_serial-F5A524?style=for-the-badge&labelColor=0B0B10" alt="Paravai on Pocket FM" /></a></p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>Arjun's Slow Revenge</h3>
-      <p><sub>English, Drama. A clerk in a Chennai textile company turns out to be the hidden heir, and takes back the company that was taken from his father. Past a hundred episodes and still running.</sub></p>
-      <p><a href="https://pocketfm.com/show/arjuns-slow-revenge/1d4ab603b4483c30c9b9139eaa2e84016995c81b" target="_blank"><img src="https://img.shields.io/badge/Listen_on_Pocket_FM-English_serial-F5A524?style=for-the-badge&labelColor=0B0B10" alt="Arjun's Slow Revenge on Pocket FM" /></a></p>
-    </td>
-  </tr>
-</table>
+<h3 align="center">பறவை · Paravai</h3>
 
-<br />
+<p align="center">
+  <sub>Tamil, Suspense &amp; Thriller. A young Chennai reporter follows a tattoo shop where a small black bird
+  tattoo pays ten thousand rupees in five minutes, and finds out who is paying, and why.</sub>
+</p>
+
+<p align="center">
+  <a href="https://pocketfm.com/show/paravai/8ba3ff764fb5e5bb39105acc5ab97c8f5ba8e65b" target="_blank"><img src="https://img.shields.io/badge/Listen_on_Pocket_FM-Tamil_serial-F5A524?style=for-the-badge&labelColor=0B0B10" alt="Paravai on Pocket FM" /></a>
+</p>
+
+<h3 align="center">Arjun's Slow Revenge</h3>
+
+<p align="center">
+  <sub>English, Drama. A clerk in a Chennai textile company turns out to be the hidden heir, and takes back the
+  company that was taken from his father. Past a hundred episodes and still running.</sub>
+</p>
+
+<p align="center">
+  <a href="https://pocketfm.com/show/arjuns-slow-revenge/1d4ab603b4483c30c9b9139eaa2e84016995c81b" target="_blank"><img src="https://img.shields.io/badge/Listen_on_Pocket_FM-English_serial-F5A524?style=for-the-badge&labelColor=0B0B10" alt="Arjun's Slow Revenge on Pocket FM" /></a>
+</p>
 
 <h2 align="center">On the side</h2>
 
@@ -124,8 +138,6 @@
   that would rather have a thirty second clip than a website.
 </p>
 
-<br />
-
 <h2 align="center">Currently</h2>
 
 <p align="center">
@@ -133,8 +145,6 @@
   <img src="https://img.shields.io/badge/Next-Last_exam_in_early_January-F5A524?style=flat-square&labelColor=0B0B10" alt="Exams" />
   <img src="https://img.shields.io/badge/Also-Building_shop_sites_and_promo_videos-111111?style=flat-square&labelColor=0B0B10" alt="Building" />
 </p>
-
-<br />
 
 <h2 align="center">Reach me</h2>
 
