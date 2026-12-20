@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="S. Nandhavishnu - Department Associate, Department of Information Technology, Dr. MCET Pollachi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B10"/>
+      <stop offset="0.55" stop-color="#12121A"/>
+      <stop offset="1" stop-color="#0B0B10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5A524" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#F5A524" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5A524"/>
+      <stop offset="0.6" stop-color="#F5A524" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#F5A524" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1030" cy="80" r="260" fill="url(#glow)"/>
+  <circle cx="105" cy="290" r="180" fill="url(#glow)" opacity="0.35"/>
+
+  <text x="1020" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="300" fill="#F5A524" fill-opacity="0.07" text-anchor="end">N</text>
+
+  <rect x="80" y="96" width="56" height="4" rx="2" fill="#F5A524"/>
+
+  <text x="80" y="168" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="700" fill="#F7F7F8" letter-spacing="1">S. Nandhavishnu</text>
+
+  <text x="80" y="214" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" fill="#D6D8DE" letter-spacing="0.2">Department Associate  ·  Department of Information Technology</text>
+
+  <text x="80" y="248" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" fill="#8B8F99">Dr. Mahalingam College of Engineering and Technology, Pollachi, Tamil Nadu</text>
+
+  <rect x="0" y="312" width="1200" height="3" fill="url(#rule)"/>
+</svg>
