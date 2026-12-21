@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <b>Department Associate &#183; Dr. MCET, Pollachi</b><br />
-  <sub>I build shop pages, 3D web pages and AI video. Every site linked here is live today.</sub>
+  <sub>Shop pages, 3D web pages and AI video, for businesses in and around Pollachi and Coimbatore.<br />
+  Every site linked here is live today.</sub>
 </p>
 
 <p align="center">
@@ -41,14 +41,14 @@
     <td width="48%" valign="top" align="center">
       <a href="https://pizza-crave.web.app" target="_blank"><img src="pizza-crave.jpg" width="100%" alt="Pizza Crave website" /></a><br /><br />
       <b>Pizza Crave</b><br />
-      <sub>Restaurant site with a 3D scroll hero and a pizza builder that prices every topping as you tap it.</sub><br /><br />
+      <sub>Restaurant site with a 3D scroll hero and a pizza builder that prices each topping as you tap.</sub><br /><br />
       <a href="https://pizza-crave.web.app" target="_blank"><b><sub>pizza-crave.web.app</sub></b></a>
     </td>
     <td width="4%">&#160;</td>
     <td width="48%" valign="top" align="center">
       <a href="https://drivenow-car-rental.web.app" target="_blank"><img src="drivenow.jpg" width="100%" alt="DriveNow car rental website" /></a><br /><br />
       <b>DriveNow</b><br />
-      <sub>Car rental site where the camera circles the car as you scroll, and a booking finishes in under a minute.</sub><br /><br />
+      <sub>Car rental site where the camera circles the car as you scroll, and booking takes a minute.</sub><br /><br />
       <a href="https://drivenow-car-rental.web.app" target="_blank"><b><sub>drivenow-car-rental.web.app</sub></b></a>
     </td>
   </tr>
