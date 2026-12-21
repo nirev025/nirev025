@@ -1,81 +1,98 @@
 <p align="center">
-  <img src="header-nandhu.svg" width="100%" alt="S. Nandhavishnu, Department Associate, Dr. MCET Pollachi" />
+  <img src="banner.svg" width="100%" alt="Nandhu, Department Associate at Dr. MCET, Pollachi. Shop pages, 3D web pages and AI video." />
 </p>
 
 <p align="center">
-  <a href="https://github.com/nirev025">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=F5A524&center=true&vCenter=true&width=640&lines=Department+Associate+at+Dr.+MCET%2C+Pollachi;Pages+built+with+Python%2C+Django+and+Firebase;Two+serials+on+Pocket+FM;3D+web+pages+and+AI+video+work" alt="What I do" />
-  </a>
+  <b>Department Associate &#183; Dr. MCET, Pollachi</b><br />
+  <sub>I build shop pages, 3D web pages and AI video. Every site linked here is live today.</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pollachi-Tamil_Nadu-111111?style=flat-square&labelColor=0B0B10" alt="Pollachi, Tamil Nadu" />
-  <img src="https://img.shields.io/badge/Dr._MCET-Department_of_IT-F5A524?style=flat-square&labelColor=0B0B10" alt="Dr. MCET, Department of IT" />
-  <img src="https://img.shields.io/badge/MBA_(HR)-in_progress-111111?style=flat-square&labelColor=0B0B10" alt="MBA (HR) in progress" />
-  <img src="https://komarev.com/ghpvc/?username=nirev025&label=PROFILE%20VIEWS&color=f5a524&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Pollachi-Tamil_Nadu-111111?style=flat-square&amp;labelColor=0B0B10" alt="Pollachi, Tamil Nadu" />
+  <img src="https://img.shields.io/badge/Dr._MCET-Department_of_IT-F5A524?style=flat-square&amp;labelColor=0B0B10" alt="Dr. MCET, Department of IT" />
+  <img src="https://img.shields.io/badge/MBA_(HR)-in_progress-111111?style=flat-square&amp;labelColor=0B0B10" alt="MBA in HR, in progress" />
 </p>
 
-<h2 align="center">About me</h2>
+<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">01&#160;&#160;About</h2>
 
 <p align="center">
-  I'm <b>Nandhu</b>, from Pollachi in Tamil Nadu. I work in the <b>Department of Information Technology</b> at
-  <b>Dr. Mahalingam College of Engineering and Technology</b>, where I have been since October 2021.<br />
-  I hold a B.Com (Computer Applications) and I'm doing a distance <b>MBA in HR</b> at Alagappa University.
-</p>
-
-<p align="center">
-  My work sits between design and code. I take an idea for a page, a menu or a shop video,
-  build it, and put it live on a real address. Every site below is running right now, and every
-  link goes to the real thing.
-</p>
-
-> **What I'm looking for**
-> A web development or IT role in or around Pollachi and Coimbatore, where the pages I build are part of the job.
-> I also take freelance work on shop websites and short promo videos.
-
-<h2 align="center">Things I've shipped</h2>
-
-<p align="center">
-  <a href="https://pizza-crave.web.app" target="_blank"><img src="pizza-crave.jpg" width="100%" alt="Pizza Crave website" /></a>
-</p>
-
-<h3 align="center">Pizza Crave</h3>
-
-<p align="center">
-  <sub>A restaurant site for a wood-fired pizza shop: a 3D scroll hero, a build-your-own-pizza builder that
-  prices every topping as you tap it, a cart with order cancel, and table booking.</sub>
+  I work in the <b>Department of Information Technology</b> at <b>Dr. Mahalingam College of Engineering and Technology</b>,
+  Pollachi, where I have been since October 2021. I hold a B.Com in Computer Applications and I am doing a
+  distance <b>MBA in HR</b> at Alagappa University.
 </p>
 
 <p align="center">
-  <a href="https://pizza-crave.web.app" target="_blank"><img src="https://img.shields.io/badge/Live_site-Visit-F5A524?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0B0B10" alt="Pizza Crave live site" /></a>
+  <sub>My work sits between design and code. I take an idea for a page, a menu or a shop video, build it, and put it
+  live on a real address. Nothing on this page is a mock-up.</sub>
 </p>
 
-<p align="center"><sub>pizza-crave.web.app</sub></p>
+<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">02&#160;&#160;Selected work</h2>
 
 <p align="center">
-  <a href="https://drivenow-car-rental.web.app" target="_blank"><img src="drivenow.jpg" width="100%" alt="DriveNow car rental site" /></a>
+  <sub>Two sites I built and shipped for real businesses. Both are open right now.</sub>
 </p>
 
-<h3 align="center">DriveNow</h3>
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr>
+    <td width="48%" valign="top" align="center">
+      <a href="https://pizza-crave.web.app" target="_blank"><img src="pizza-crave.jpg" width="100%" alt="Pizza Crave website" /></a><br /><br />
+      <b>Pizza Crave</b><br />
+      <sub>Restaurant site with a 3D scroll hero and a pizza builder that prices every topping as you tap it.</sub><br /><br />
+      <a href="https://pizza-crave.web.app" target="_blank"><b><sub>pizza-crave.web.app</sub></b></a>
+    </td>
+    <td width="4%">&#160;</td>
+    <td width="48%" valign="top" align="center">
+      <a href="https://drivenow-car-rental.web.app" target="_blank"><img src="drivenow.jpg" width="100%" alt="DriveNow car rental website" /></a><br /><br />
+      <b>DriveNow</b><br />
+      <sub>Car rental site where the camera circles the car as you scroll, and a booking finishes in under a minute.</sub><br /><br />
+      <a href="https://drivenow-car-rental.web.app" target="_blank"><b><sub>drivenow-car-rental.web.app</sub></b></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <sub>A car rental demo: the camera circles a 3D car as you scroll, a booking flow that finishes in under a
-  minute, and a small admin page to add and tag cars.</sub>
+  <sub><b>MCET ITES</b> &#183; the department's own system for labs, devices and grievances at Dr. MCET. Python, running on
+  PythonAnywhere, behind a staff sign-in.</sub>
 </p>
 
 <p align="center">
-  <a href="https://drivenow-car-rental.web.app" target="_blank"><img src="https://img.shields.io/badge/Live_demo-Visit-F5A524?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0B0B10" alt="DriveNow live demo" /></a>
+  <sub>On the side I make short AI videos for local shops: a sign board or a logo that assembles itself in 3D, with the
+  shop's own name kept exactly as it is on the board.</sub>
 </p>
 
-<p align="center"><sub>drivenow-car-rental.web.app</sub></p>
+<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">03&#160;&#160;Writing on Pocket FM</h2>
 
 <p align="center">
-  <b>MCET ITES</b> <sub>· the department's own system for labs, devices and grievances at Dr. MCET. Python, running on PythonAnywhere, behind a staff sign-in.</sub>
+  <sub>Serial fiction, published chapter by chapter on Pocket FM. Two series, both running: one in Tamil, one in English.</sub>
 </p>
 
-<h2 align="center">How I work</h2>
+<p align="center">
+  <b>பறவை &#183; Paravai</b><br />
+  <sub>Tamil &#183; Suspense &amp; Thriller</sub><br /><br />
+  <sub>A young Chennai reporter follows a tattoo shop where a small black bird tattoo pays ten thousand rupees in five
+  minutes, and finds out who is paying, and why.</sub><br /><br />
+  <a href="https://pocketfm.com/show/paravai/8ba3ff764fb5e5bb39105acc5ab97c8f5ba8e65b" target="_blank"><b><sub>Listen in Tamil on Pocket FM</sub></b></a>
+</p>
 
-<table width="100%" border="0" align="center">
+<p align="center">
+  <b>Arjun's Slow Revenge</b><br />
+  <sub>English &#183; Drama</sub><br /><br />
+  <sub>A clerk in a Chennai textile company turns out to be the hidden heir, and takes back the company that was taken
+  from his father. Past a hundred episodes and still going.</sub><br /><br />
+  <a href="https://pocketfm.com/show/arjuns-slow-revenge/1d4ab603b4483c30c9b9139eaa2e84016995c81b" target="_blank"><b><sub>Listen in English on Pocket FM</sub></b></a>
+</p>
+
+<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">04&#160;&#160;How I work</h2>
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr>
     <td width="30%" valign="top"><b>Start from the real shop</b></td>
     <td valign="top"><sub>Real photos, real menu, the shop's real name in Tamil or English. Nothing stock unless the shop has no photo of its own.</sub></td>
@@ -94,62 +111,32 @@
   </tr>
 </table>
 
-<p align="center"><sub>Python · Django · HTML · CSS · JavaScript · GSAP · Firebase · Git</sub></p>
+<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">05&#160;&#160;Tools</h2>
+
+<p align="center"><sub>Python &#183; Django &#183; HTML &#183; CSS &#183; JavaScript &#183; GSAP &#183; Firebase &#183; Git</sub></p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,django,html,css,js,firebase,git,github&theme=dark" alt="Python, Django, HTML, CSS, JavaScript, Firebase, Git, GitHub" />
+  <a href="https://skillicons.dev" target="_blank">
+    <img src="https://skillicons.dev/icons?i=py,django,html,css,js,firebase,git,github&amp;theme=dark" alt="Python, Django, HTML, CSS, JavaScript, Firebase, Git, GitHub" />
   </a>
 </p>
 
-<h2 align="center">Writing on Pocket FM</h2>
+<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+
+<h2 align="center">06&#160;&#160;What I am looking for</h2>
 
 <p align="center">
-  I publish serial fiction on Pocket FM. Two series, both live: one in Tamil, one in English.
-</p>
-
-<h3 align="center">பறவை · Paravai</h3>
-
-<p align="center">
-  <sub>Tamil, Suspense &amp; Thriller. A young Chennai reporter follows a tattoo shop where a small black bird
-  tattoo pays ten thousand rupees in five minutes, and finds out who is paying, and why.</sub>
+  <b>A web development or IT role around Pollachi and Coimbatore</b>, where the pages I build are part of the job.
 </p>
 
 <p align="center">
-  <a href="https://pocketfm.com/show/paravai/8ba3ff764fb5e5bb39105acc5ab97c8f5ba8e65b" target="_blank"><img src="https://img.shields.io/badge/Listen_on_Pocket_FM-Tamil_serial-F5A524?style=for-the-badge&labelColor=0B0B10" alt="Paravai on Pocket FM" /></a>
-</p>
-
-<h3 align="center">Arjun's Slow Revenge</h3>
-
-<p align="center">
-  <sub>English, Drama. A clerk in a Chennai textile company turns out to be the hidden heir, and takes back the
-  company that was taken from his father. Past a hundred episodes and still running.</sub>
+  <sub>I also take freelance work on shop websites and short promo videos. GitHub is the fastest way to reach me.</sub>
 </p>
 
 <p align="center">
-  <a href="https://pocketfm.com/show/arjuns-slow-revenge/1d4ab603b4483c30c9b9139eaa2e84016995c81b" target="_blank"><img src="https://img.shields.io/badge/Listen_on_Pocket_FM-English_serial-F5A524?style=for-the-badge&labelColor=0B0B10" alt="Arjun's Slow Revenge on Pocket FM" /></a>
+  <a href="https://github.com/nirev025" target="_blank"><img src="https://img.shields.io/badge/GitHub-nirev025-F5A524?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=0B0B10" alt="GitHub nirev025" /></a>
 </p>
 
-<h2 align="center">On the side</h2>
-
-<p align="center">
-  I make short AI videos for local shops: sign boards and logos that assemble themselves in 3D,
-  with the shop's own name kept exactly as it is on the board. Same idea as the pages, for the shop
-  that would rather have a thirty second clip than a website.
-</p>
-
-<h2 align="center">Currently</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Now-Finishing_semester_one_of_the_MBA-111111?style=flat-square&labelColor=0B0B10" alt="MBA" />
-  <img src="https://img.shields.io/badge/Next-Last_exam_in_early_January-F5A524?style=flat-square&labelColor=0B0B10" alt="Exams" />
-  <img src="https://img.shields.io/badge/Also-Building_shop_sites_and_promo_videos-111111?style=flat-square&labelColor=0B0B10" alt="Building" />
-</p>
-
-<h2 align="center">Reach me</h2>
-
-<p align="center">
-  <a href="https://github.com/nirev025" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="56" height="56" alt="GitHub" /></a>
-</p>
-
-<p align="center"><sub>Nandhu · S. Nandhavishnu · Pollachi, Tamil Nadu</sub></p>
+<p align="center"><sub>Pollachi, Tamil Nadu</sub></p>
