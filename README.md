@@ -13,6 +13,16 @@
   <img src="https://img.shields.io/badge/MBA_(HR)-in_progress-111111?style=flat-square&amp;labelColor=0B0B10" alt="MBA in HR, in progress" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Certified-Anthropic_Claude_Academy-F5A524?style=flat-square&amp;labelColor=0B0B10" alt="Certified by Anthropic Claude Academy" />
+  <img src="https://img.shields.io/badge/Certified-AWS_Training_%26_Certification-F5A524?style=flat-square&amp;labelColor=0B0B10" alt="Certified by AWS Training and Certification" />
+  <img src="https://img.shields.io/badge/Certified-OpenAI_Academy-F5A524?style=flat-square&amp;labelColor=0B0B10" alt="Certified by OpenAI Academy" />
+  <img src="https://img.shields.io/badge/Certified-IBM_SkillsBuild-F5A524?style=flat-square&amp;labelColor=0B0B10" alt="Certified by IBM SkillsBuild" />
+  <img src="https://img.shields.io/badge/Certified-Simplilearn-F5A524?style=flat-square&amp;labelColor=0B0B10" alt="Certified by Simplilearn" />
+  <img src="https://img.shields.io/badge/Certified-MongoDB-F5A524?style=flat-square&amp;labelColor=0B0B10" alt="Certified by MongoDB" />
+  <img src="https://img.shields.io/badge/Certified-Great_Learning_Academy-F5A524?style=flat-square&amp;labelColor=0B0B10" alt="Certified by Great Learning Academy" />
+</p>
+
 <p align="center"><img src="divider.svg" width="100%" alt="" /></p>
 
 <h2 align="center">01&#160;&#160;About</h2>
